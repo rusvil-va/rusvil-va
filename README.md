@@ -6,6 +6,27 @@ I’m an **Automation Specialist** passionate about connecting CRMs, APIs, and A
 
 ---
 
+# 👋 Hi, I'm Russel
+
+**Automation Engineer | AI Systems Builder | CRM & API Integration Specialist**
+
+I build **AI-powered automations, CRM integrations, API-driven workflows, and business systems** that reduce manual work and connect disconnected tools.
+
+💡 *“If it saves time or makes data flow smoother — I’ll automate it.”*
+
+---
+
+## 🚀 Explore My Work
+
+I build practical **AI automations, CRM workflows, API integrations, and business dashboards**.
+
+👉 **Check out my pinned repositories below** to see real examples of how I design, automate, integrate, and document business systems.
+
+⭐ Each featured project highlights the **problem, solution, architecture, workflow, technologies used, and business value.**
+
+
+---
+
 ## 🚀 What I Do
 
 I build **AI-powered automations** that connect tools, CRMs, and APIs — simplifying complex workflows and enabling scalable systems for businesses.
