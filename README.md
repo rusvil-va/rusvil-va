@@ -1,11 +1,3 @@
-# 👋 Hi, I'm Russel  
-
-I’m an **Automation Specialist** passionate about connecting CRMs, APIs, and AI tools to create efficient, scalable systems.  
-
-💡 *“If it saves time or makes data flow smoother — I’ll automate it.”*  
-
----
-
 # 👋 Hi, I'm Russel
 
 **Automation Engineer | AI Systems Builder | CRM & API Integration Specialist**
@@ -24,7 +16,6 @@ I build practical **AI automations, CRM workflows, API integrations, and busines
 
 ⭐ Each featured project highlights the **problem, solution, architecture, workflow, technologies used, and business value.**
 
-
 ---
 
 ## 🚀 What I Do
@@ -38,9 +29,9 @@ I build **AI-powered automations** that connect tools, CRMs, and APIs — simpli
 - 🗂️ CRM and marketplace integrations with **Salesforce**, **LeadPerfection**, **ActiveProspect**, and **Google Workspace**  
 - 🔗 Custom API connectors and webhook logic for multi-platform syncs including Google **Workspace** and **Marketplace**
 
-I rely on **API documentation** as my main source when building integrations —  
-AI helps me code faster, but I always **learn, adapt, and build from the docs first**.  
-> “If I know it, I do it. If I don’t, I learn it — then build it.”
+I use **API documentation as the foundation** when building integrations. AI helps me develop faster, but understanding the underlying APIs, authentication, data structures, and workflow logic comes first.
+
+> **“If I know it, I do it. If I don’t, I learn it — then build it.”**
 
 
 
@@ -69,5 +60,4 @@ AI helps me code faster, but I always **learn, adapt, and build from the docs fi
 ---
 
 ### 🌐 Connect with Me  
-🤳+63 976 056 1711  
 📧 russel.villota@gmail.com  
