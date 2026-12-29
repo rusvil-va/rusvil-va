@@ -14,7 +14,7 @@ I build **AI-powered automations, CRM integrations, API-driven workflows, and bu
 Creates SEO content for multiple locations and saves it to Google Docs.  
 **n8n • Claude • Google Workspace • Apps Script** · [Live demo](https://success-wq.github.io/mass-seo-content-generator/)
 
-### 📱 [Social Media Post Creator](https://github.com/rusvil-va/new-social-media-post-creator)
+### 📱 [Social Media Post Creator](https://github.com/rusvil-va/social-media-post-creator-demo)
 Password-protected web app for creating and publishing social posts through n8n workflows.  
 **Next.js • TypeScript • n8n • Google Sheets**
 
