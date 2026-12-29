@@ -8,13 +8,21 @@ I build **AI-powered automations, CRM integrations, API-driven workflows, and bu
 
 ---
 
-## 🚀 Explore My Work
+## 🚀 Featured Projects
 
-I build practical **AI automations, CRM workflows, API integrations, and business dashboards**.
+### 🤖 [SEO Content Generator](https://github.com/rusvil-va/SEO-Content-Generator)
+Creates SEO content for multiple locations and saves it to Google Docs.  
+**n8n • Claude • Google Workspace • Apps Script** · [Live demo](https://success-wq.github.io/mass-seo-content-generator/)
 
-👉 **Check out my pinned repositories below** to see real examples of how I design, automate, integrate, and document business systems.
+### 📱 [Social Media Post Creator](https://github.com/rusvil-va/new-social-media-post-creator)
+Password-protected web app for creating and publishing social posts through n8n workflows.  
+**Next.js • TypeScript • n8n • Google Sheets**
 
-⭐ Each featured project highlights the **problem, solution, architecture, workflow, technologies used, and business value.**
+### 🖼️ [WP Media Control Center](https://github.com/rusvil-va/wp-media-control-center)
+Reviews WordPress media images against reverse-image search evidence, logs decisions and removes confirmed ones.  
+**Python • FastAPI • WordPress • Google Sheets** · [Live demo](https://wp-media-control-center.vercel.app)
+
+📂 [More about my work and tech stack](https://github.com/rusvil-va/profile)
 
 ---
 
